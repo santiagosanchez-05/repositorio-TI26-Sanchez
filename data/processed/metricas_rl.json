@@ -1,0 +1,121 @@
+{
+  "resultados": {
+    "Sin almacenamiento": {
+      "ahorro_medio_diario": 0.0,
+      "desv": 0.0,
+      "pct_del_optimo": 0.0,
+      "deficit_MWh": 12188.0
+    },
+    "Aleatoria": {
+      "ahorro_medio_diario": -330.07584022038566,
+      "desv": 252.8439945667711,
+      "pct_del_optimo": -156.25344708997875,
+      "deficit_MWh": 46460.0
+    },
+    "Regla horaria fija": {
+      "ahorro_medio_diario": 135.3448347107438,
+      "desv": 203.88877087770402,
+      "pct_del_optimo": 64.07041774174361,
+      "deficit_MWh": 4147.5
+    },
+    "Q-Learning": {
+      "ahorro_medio_diario": 159.7028305785124,
+      "desv": 217.00880035274628,
+      "pct_del_optimo": 75.60116417868696,
+      "deficit_MWh": 2505.25
+    },
+    "Óptimo con información perfecta": {
+      "ahorro_medio_diario": 211.24387741046831,
+      "desv": 244.64338904749792,
+      "pct_del_optimo": 100.0,
+      "deficit_MWh": NaN
+    }
+  },
+  "semillas": [
+    159.42223140495867,
+    156.90943526170798,
+    153.58450413223142
+  ],
+  "grid": [
+    {
+      "alpha": 0.05,
+      "eps_final": 0.05,
+      "ahorro": 23.456150137741048
+    },
+    {
+      "alpha": 0.05,
+      "eps_final": 0.3,
+      "ahorro": 48.98641184573002
+    },
+    {
+      "alpha": 0.05,
+      "eps_final": 0.5,
+      "ahorro": 53.49194214876033
+    },
+    {
+      "alpha": 0.3,
+      "eps_final": 0.05,
+      "ahorro": 157.76411157024793
+    },
+    {
+      "alpha": 0.3,
+      "eps_final": 0.3,
+      "ahorro": 165.63127410468317
+    },
+    {
+      "alpha": 0.3,
+      "eps_final": 0.5,
+      "ahorro": 170.30053719008265
+    },
+    {
+      "alpha": 0.6,
+      "eps_final": 0.05,
+      "ahorro": 156.51758953168044
+    },
+    {
+      "alpha": 0.6,
+      "eps_final": 0.3,
+      "ahorro": 175.2239393939394
+    },
+    {
+      "alpha": 0.6,
+      "eps_final": 0.5,
+      "ahorro": 178.7834779614325
+    }
+  ],
+  "gammas": {
+    "0.9": 29.76703168044077,
+    "0.99": 152.5710950413223,
+    "1.0": 165.63127410468317
+  },
+  "alpha": 0.6,
+  "eps_final": 0.5,
+  "confirmacion": [
+    {
+      "alpha": 0.3,
+      "eps_final": 0.3,
+      "ahorro": 182.3074862258953
+    },
+    {
+      "alpha": 0.6,
+      "eps_final": 0.5,
+      "ahorro": 192.64362258953167
+    }
+  ],
+  "estados": {
+    "K-Means + renovable": 149.86422865013776,
+    "Nivel residual": 173.25057162534438,
+    "Nivel residual + K-Means": 176.9041046831956
+  },
+  "tramos": [
+    13412.0,
+    18100.0,
+    25906.75
+  ],
+  "dias": {
+    "train": 1083,
+    "test": 363
+  },
+  "recompensa_inicial": -340.01472308333337,
+  "recompensa_final": -84.14990418333333
+}
